@@ -15,7 +15,6 @@ export function DocsNav({ docs }: { docs: DocMeta[] }) {
                 {docs.map((doc) => {
                     const href = `/docs/${doc.slug}`;
                     const isActive = pathname === href;
-
                     return (
                         <li key={doc.slug}>
                             <Link

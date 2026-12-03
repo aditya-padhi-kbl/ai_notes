@@ -62,7 +62,8 @@ body {
 
 .docs-layout {
   display: flex;
-  min-height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
 }
 
 .docs-sidebar {
@@ -115,10 +116,8 @@ body {
 
 .docs-main {
   flex: 1;
-  min-width: 0;
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 2.5rem 2rem;
+  padding: 1rem 1rem;
+  overflow-y: auto;
 }
 
 @media (max-width: 768px) {

@@ -16,11 +16,13 @@ async function DocSlugContent({
     ]);
 
     if (!content) notFound();
-
+    const doc = docs.find(item => item.slug === slug)
     return (
         <div className="docs-layout">
             <DocsNav docs={docs} />
             <main className="docs-main">
+                <h1>{doc?.title}</h1>
+                <hr />
                 <MarkdownRenderer content={content} />
             </main>
         </div>
