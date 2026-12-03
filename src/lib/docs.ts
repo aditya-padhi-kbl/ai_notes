@@ -5,7 +5,6 @@ export interface DocMeta {
   slug: string;
   filename: string;
   title: string;
-  created_at: string;
 }
 
 const CONTENT_DIR = path.resolve(process.cwd(), "content");
